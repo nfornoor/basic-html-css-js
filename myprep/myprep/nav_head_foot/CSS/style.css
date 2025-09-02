@@ -1,0 +1,37 @@
+/* Navbar */
+.custom-navbar {
+  background: #2a5298;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(to right, rgba(30, 60, 114, 0.8), rgba(42, 82, 152, 0.8)),
+              url('https://picsum.photos/1920/1080?random') no-repeat center center/cover;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  margin-top: 10px;
+}
+
+/* Footer */
+.custom-footer {
+  background: #1e3c72;
+}
+
+.social-link {
+  color: #fff;
+  font-size: 1.5rem;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+}
+
+.social-link:hover {
+  color: #f5b6a0;
+}

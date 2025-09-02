@@ -1,0 +1,36 @@
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #111;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+.sidebar .nav-link {
+  color: #bbb;
+  margin-bottom: 10px;
+}
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+  color: #f8c146;
+}
+
+/* Main Content */
+.content {
+  margin-left: 220px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Carousel */
+.carousel-inner img {
+  height: 90vh;
+  object-fit: cover;
+}
+
+/* Footer */
+.card-footer {
+  border-top: 2px solid #ddd;
+}

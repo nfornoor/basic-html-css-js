@@ -1,0 +1,67 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url('/webpage/images/Hamim_st.jpg') no-repeat center center/cover;
+  color: #fff;
+  padding-top: 100px;
+}
+/*dark overlay*/
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.55); /* dark overlay */
+  z-index: 1;
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #f5b6a0;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7); /* makes text pop */
+}
+
+.hero-name {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #ffe7b0;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+
+.hero-text {
+  max-width: 500px;
+  margin: 20px 0;
+  font-size: 1.2rem;
+  color: #f1f1f1;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+.hero-email {
+  font-style: italic;
+  color: #d6e0d3;
+  text-decoration: underline;
+  font-weight: 500;
+}
+.btn-outline-danger {
+  border-radius: 50px;
+  padding: 10px 25px;
+  border-width: 2px;
+  color: #fff;
+  border-color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.2);
+  backdrop-filter: blur(5px);
+}
+
+.btn-outline-danger:hover {
+  background: #ff6b6b;
+  border-color: #ff6b6b;
+  color: #fff;
+}
+.navbar{
+    background-color: #e3f2fd;
+}

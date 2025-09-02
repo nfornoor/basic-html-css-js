@@ -1,0 +1,47 @@
+/* General Page Style */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  margin: 0;
+  padding: 0;
+}
+
+/* Card Styling */
+.form-card {
+  border-radius: 15px;
+  background: #fff;
+}
+
+/* Title */
+.form-title {
+  font-weight: 600;
+  color: #2a5298;
+}
+
+/* Input Fields */
+.form-control,
+.form-select {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease-in-out;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #2a5298;
+  box-shadow: 0 0 6px rgba(42, 82, 152, 0.5);
+}
+
+/* Button */
+.btn-submit {
+  background: #2a5298;
+  color: #fff;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-submit:hover {
+  background: #1e3c72;
+  transform: scale(1.05);
+}
